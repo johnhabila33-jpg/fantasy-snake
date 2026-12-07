@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Snake</title>
+    <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <h1>FANTASY SNAKE</h1>
+        <p class="subtitle">Eat. Grow. Survive.</p>
+
+        <div class="score-board">
+            <span>SCORE</span>
+            <span id="score">0</span>
+        </div>
+
+        <div class="game-board">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+        </div>
+
+        <button id="startBtn">START GAME</button>
+        <p class="instructions">Use arrow keys or W A S D to move around the board.</p>
+    </main>
+
+    <script src="snake.js"></script>
+</body>
+</html>
